@@ -75,8 +75,7 @@ Each step's evidence directly informed the next — a good example of the "think
 
 ## 📸 Screenshots
 
-Evidence screenshots are stored in [`/screenshots`](./screenshots). New screenshots can be added and automatically indexed into this README using the helper script below.
-
+Evidence screenshots are stored in [`/screenshots`](./screenshots). 
 <!-- SCREENSHOTS:START -->
 <!-- Screenshots are inserted below this line automatically by scripts/add_screenshot.py -->
 <!-- SCREENSHOTS:END -->
