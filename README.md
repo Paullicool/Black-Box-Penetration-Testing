@@ -13,7 +13,7 @@
 
 ## 📋 Overview
 
-This repository documents my approach to a 5-day black-box penetration test against a simulated hospital web application, completed as part of the Networkwalks training program. The engagement followed a realistic client scenario: identify and exploit vulnerabilities, document findings professionally, and deliver a client-ready penetration testing report.
+This repository documents my approach to a 5-day black-box penetration test against a simulated hospital web application, completed as part of the Networkwalks Cybersecurity Internship program. The engagement followed a realistic client scenario: identify and exploit vulnerabilities, document findings professionally, and deliver a client-ready penetration testing report.
 
 ## 🎯 Engagement Milestones
 
