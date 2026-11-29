@@ -73,37 +73,7 @@ Each step's evidence directly informed the next — a good example of the "think
 
 *Full technical detail, proof-of-concept payloads, and remediation guidance are documented in the private client-style report and withheld from this public repository.*
 
-## 📸 Screenshots
 
-Evidence screenshots are stored in [`/screenshots`](./screenshots). 
-<!-- SCREENSHOTS:START -->
-<!-- Screenshots are inserted below this line automatically by scripts/add_screenshot.py -->
-<!-- SCREENSHOTS:END -->
-
-## 📁 Repository Structure
-
-```
-.
-├── README.md
-├── LICENSE
-├── .gitignore
-├── screenshots/        # Sanitized evidence screenshots
-│   └── .gitkeep
-└── scripts/
-    └── add_screenshot.py   # Helper script to add & index screenshots
-```
-
-## 🧰 Using the Screenshot Script
-
-```bash
-python3 scripts/add_screenshot.py /path/to/your/screenshot.png "Finding 1 - SQL Injection Error Disclosure"
-```
-
-This will:
-1. Copy the image into `screenshots/`, renamed sequentially (e.g., `01-finding-1-sql-injection-error-disclosure.png`)
-2. Automatically insert a Markdown image embed + caption into this README between the `SCREENSHOTS:START` / `SCREENSHOTS:END` markers
-
-See [`scripts/add_screenshot.py`](./scripts/add_screenshot.py) for details.
 
 ## 📚 Skills Demonstrated
 
@@ -120,4 +90,4 @@ See [`scripts/add_screenshot.py`](./scripts/add_screenshot.py) for details.
 The complete, detailed penetration testing report — including proof-of-concept payloads, exploitation steps, and remediation recommendations — was produced as the formal engagement deliverable and is available upon request for professional review (e.g., recruiters, hiring managers).
 
 ---
-*Completed as part of the [Networkwalks](https://networkwalks.com) Penetration Testing training program. This project is for educational purposes only.*
+*Completed as part of the [Networkwalks](https://networkwalks.com) Cybersecurity Internship program. This project is for educational purposes only.*
